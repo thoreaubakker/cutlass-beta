@@ -66,25 +66,27 @@
   <div class="brand">KRINJAH</div>
   <h1>Cutlass beta</h1>
   <p class="lead">Drop in a break. Cutlass chops it, picks a kit, and plays it like a jungle drummer, with fills, layers, CHAOS and drag-out to MIDI or audio.</p>
-  <p><span class="badge">Latest: 0.21.0 (Nov 14) · Mac + Windows · VST3 / AU / Standalone</span></p>
+  <p><span class="badge">Latest: 0.22.0 (Dec 2) · Mac + Windows + Linux (Experimental) · VST3 / AU / Standalone</span></p>
 
   <div class="downloads">
-    <a class="btn" href="https://github.com/thoreaubakker/cutlass-beta/releases/download/v0.21.0/Cutlass-0.21.0-Windows-Setup.exe">Download for Windows<small>Windows 10 or 11 · Setup.exe</small></a>
-    <a class="btn" href="https://github.com/thoreaubakker/cutlass-beta/releases/download/v0.21.0/Cutlass-0.21.0-Mac.pkg">Download for Mac<small>macOS 10.15 or newer · Intel + Apple chip · .pkg</small></a>
+    <a class="btn" href="https://github.com/thoreaubakker/cutlass-beta/releases/download/v0.22.0/Cutlass-0.22.0-Windows-Setup.exe">Download for Windows<small>Windows 10 or 11 · Setup.exe</small></a>
+    <a class="btn" href="https://github.com/thoreaubakker/cutlass-beta/releases/download/v0.22.0/Cutlass-0.22.0-Mac.pkg">Download for Mac<small>macOS 10.15 or newer · Intel + Apple chip · .pkg</small></a>
   </div>
-  <p class="small">Both downloads come straight from GitHub, where the files are kept: <a href="https://github.com/thoreaubakker/cutlass-beta/releases/tag/v0.21.0" target="_blank" rel="noopener">see the release page</a>.</p>
+  <p class="small"><b>Linux (Experimental):</b> <a href="https://github.com/thoreaubakker/cutlass-beta/releases/download/v0.22.0/Cutlass-0.22.0-Linux.tar.gz">Cutlass-0.22.0-Linux.tar.gz</a>, VST3 + standalone, Ubuntu 22.04 or newer (64-bit). It's the first Linux version: see <a href="#linux">Install on Linux</a>, and tell me how it goes.</p>
+  <p class="small">All downloads come straight from GitHub, where the files are kept: <a href="https://github.com/thoreaubakker/cutlass-beta/releases/tag/v0.22.0" target="_blank" rel="noopener">see the release page</a>.</p>
   <p class="safe">Only download Cutlass from this page. I'll never send it any other way. If you got it somewhere else, delete it.</p>
-  <h2>What's new in 0.21</h2>
+  <h2>What's new in 0.22</h2>
   <div class="card">
-    <p><b>Thank you.</b> 1,276 of you signed up, Cutlass was downloaded 633 times in its first week, and 60 of you wrote in with about 140 ideas and bug reports. Most of this update comes straight from those emails.</p>
-    <p><b>You said: give CHAOS more control and more interesting shuffles.</b> CHAOS is rebuilt. It now plays four-bar phrases made from bars I chopped and programmed: a starting bar, an answer, the starting bar again, and an ending roll. Press SPIN for a new phrase, right-click SPIN to go back one. RISK goes much further: from about 70 up, the phrase gets cut up with pieces of other bars, stutters, low hits and reverse swells. New PITCH and ROLLS switches turn pitched hits or rolls off.</p>
-    <p><b>You said: you love the fills.</b> So here are 23 more: short rolls, pitched rises, ghost fills, low hits that ring, and answer bars I programmed. 34 fills in all. The arrows by FILL step through them, and AUTO picks from them.</p>
-    <p><b>You said: let me mute a drum, and give me stems.</b> Click a drum's name in the pattern (KICK, SNARE, RIM, HAT) to mute it. Shift-click plays that drum alone, so DRAG AUDIO gives you just the kick, or just the snare.</p>
-    <p><b>You said: the window is too big or too small for my screen.</b> SIZE, bottom left: pick 60% to 200%, or drag the corner. Cutlass remembers it, and the first open fits your screen. Blurry in Ableton? Right-click Cutlass's title bar in Live, untick Auto-Scale Plug-in Window, then pick a SIZE.</p>
-    <p><b>Also new:</b> MIX (a pad can play several hits from the break at random, so it doesn't repeat the same chop), CLEAR (empties the pattern so you can click in your own), quick links at the bottom right, and a WHAT'S NEW tag at the top left with this list inside the plugin.</p>
-    <p><b>Fixed:</b> the standalone app's tempo stuck at 120 (click the SONG box and type a tempo), text overlapping at the top right, a hit on 1.1 showing at the end of the loop in Logic, DRAG MIDI with 2 FILLS now holds both fills, a relabelled slice keeps its label when you move its start, the space bar works in your music program while a layer window is open, the pattern number shows when you automate it, and fewer clicks where slices join.</p>
-    <p><b>Not yet, and why:</b> saving your own patterns is the most asked-for feature (8 of you). It needs care so that saved patterns never break, and it is next, in 0.22.</p>
-    <p class="small">0.21 installs over 0.20. Your saved projects keep working: a project saved on CHAOS in 0.20 plays the phrase it was saved with until you press SPIN, and a project that used one of the old fills keeps it.</p>
+    <p><b>Thank you.</b> 1,565 of you signed up, Cutlass has been downloaded 1,335 times, and over 110 of you wrote in with more than 200 ideas and bug reports. This update is built from those emails.</p>
+    <p><b>You said: let me save my own patterns.</b> The most asked-for feature. Edit a pattern, press <b>SAVE</b>, and it's yours: find it under <b>MINE</b>, in any song. Right-click SAVE to rename or delete. Drum MIDI files (kick C1, snare D1, hat F#1) dropped in Documents → Cutlass → Patterns show up there too.</p>
+    <p><b>You said: I can't edit bars 5 and up.</b> Long patterns now have pages (1-4, 5-8, 9-12...) above the grid. <b>FOLLOW</b> turns the pages with the playhead. <b>ZOOM</b> (or the mouse wheel) shows 2 bars or 1 bar, so rolls are easy to click in. Right-click a bar number to copy, paste or clear a whole bar.</p>
+    <p><b>You said: the hits bleed, or they're cut too short.</b> A <b>LENGTH</b> knob on each pad: left cuts the drum shorter, right lets it ring on (lovely on hats). Double-click to reset.</p>
+    <p><b>You said: I want the kick and snare on their own channels.</b> <b>OUTPUTS</b>, in 2 KIT: tick a drum and it gets its own output. The menu shows the steps for Ableton, FL Studio, Reaper and Logic.</p>
+    <p><b>You said: I have to press PLAY again every time I open my song.</b> Not any more: saved songs play with your DAW's play button.</p>
+    <p><b>Also new:</b> + MIX keeps your hit and adds the next one, instead of swapping it. Right-click a hit in the break and pick NONE (LEAVE OUT) to keep it out of the kit. MP3 breaks load like WAV. And a first, Experimental Linux version.</p>
+    <p><b>Fixed:</b> the Mac standalone app crashing with a Bluetooth MIDI keyboard, SIZE opening bigger than the screen (sizes that don't fit are now greyed out), DRAG MIDI with a drum muted, and safer handling of projects and files from other people.</p>
+    <p><b>Not yet, and why:</b> presets that save a whole setup (kit, layers and settings, not just the pattern). It's next on the list. Crash cymbals, more patterns and time-stretch are being worked on.</p>
+    <p class="small"><b>Songs made with an older beta</b> still open, but may play differently: PLAY now comes on by itself, and automation of the pattern buttons may need redrawing. If you have a song you want to keep exactly as it is, bounce Cutlass to audio before you install 0.22.</p>
   </div>
 
   <h2>See it in action</h2>
@@ -133,6 +135,14 @@
   
   <p class="small">Mac builds are signed and checked by Apple, so they open with no warning. The first time you use DRAG AUDIO or SAVE BUG REPORT, your Mac may ask whether your music program can use your Documents or Desktop folder. That's where Cutlass saves those files, so click OK.</p>
 
+  <h2 id="linux">Install on Linux (Experimental)</h2>
+  <ol>
+    <li>Download <code>Cutlass-0.22.0-Linux.tar.gz</code> and unpack it.</li>
+    <li>Open a terminal in the unpacked folder and type <code>./install.sh</code>. It installs the VST3 to <code>~/.vst3</code> and the Cutlass app for your own user (no password needed). <code>./install.sh --uninstall</code> takes it out again.</li>
+    <li>Restart your music program and rescan plugins (Bitwig, REAPER and Ardour load VST3).</li>
+  </ol>
+  <p class="small">Needs a 64-bit PC with Ubuntu 22.04 or newer, or a similar Linux from 2022 on. This is the first Linux version and very few people have tried it, so please tell me your Linux, your music program, and what worked. READ-ME.txt in the download has more.</p>
+
   <h2>Your first minute</h2>
   <ol>
     <li>Put Cutlass on a MIDI (instrument) track.</li>
@@ -156,14 +166,14 @@
     <li>On some breaks a kick or snare gets cut in two. Try the SENSITIVITY knob or EDIT CUTS.</li>
     <li>On a few breaks the kit finds no hat or rim at low SENSITIVITY. Turn it up a little.</li>
     <li>Tested in Ableton. FL Studio, Logic, Cubase, Bitwig and others are new territory: tell me how it goes.</li>
-    <li>CHAOS is rebuilt in 0.21. Tell me which spins sound great and which don't.</li>
+    <li>Linux is Experimental. DRAG MIDI and DRAG AUDIO may not work in every Linux music program yet.</li>
     <li>Mac: shift-click to select a ghost note doesn't work yet.</li>
     <li>Renoise: dragging a break in from Explorer doesn't work yet. Use LOAD.</li>
   </ul>
 
   <h2>What's next</h2>
   <div class="card">
-    <p><b>Next update: 0.22.</b> Saving your own patterns, a closer view of the pattern grid, and a clearer MUTE. Each update gets a short "You said / I changed / Not yet, and why" on this page.</p>
+    <p><b>Next update: 0.23.</b> Presets for a whole setup, and more of what you send in. Each update gets a short "You said / I changed / Not yet, and why" on this page.</p>
     <p><b>Being worked on</b> (no dates yet): layered breaks (a second break under the first), a CRASH pad, more patterns, and time-stretch. Tell me what you'd want next in your notes.</p>
   </div>
 
